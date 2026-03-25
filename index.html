@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>STUDENT RECORD MANAGEMENT SYSTEM</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎓 STUDENT RECORD MANAGEMENT SYSTEM</h1>
+
+    <h3>ADD / EDIT STUDENT</h3>
+    <input type="text" id="name" placeholder="Enter Student Name" />
+    <input type="number" id="roll" placeholder="Enter Roll Number" />
+    <input type="text" id="class" placeholder="Enter Class" />
+    <input type="number" id="cgpa" placeholder="Enter CGPA" step="0.01" />
+    <button onclick="addOrEditStudent()" id="submitBtn">➕ Add Student</button>
+
+    <h3>SEARCH STUDENT</h3>
+    <input type="text" id="searchInput" placeholder="Search by Roll Number or Name" />
+    <button onclick="searchStudent()">🔍 Search</button>
+    <div id="searchResult"></div>
+
+    <h3>SHOW ALL STUDENTS (SORTED BY CGPA)</h3>
+    <button onclick="displayStudents()">📋 Show All</button>
+    <div id="allStudents"></div>
+  </div>
+
+  <div id="messageBox"></div>
+
+  <script src="dsa.js"></script>
+</body>
+</html>
